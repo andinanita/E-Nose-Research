@@ -1,0 +1,29 @@
+
+# Raw datasets
+data/
+datasets/
+
+# Research outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Sensitive files
+.env
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.log
+# Generated output folders
+Output/
+outputs/
